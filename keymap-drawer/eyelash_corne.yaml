@@ -113,11 +113,11 @@ layers:
   - <
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:backspace-reverse-outline$$
-  - $$mdi:apple-keyboard-shift$$
+  - Alt+$$mdi:arrow-left-bold$$
   - $$mdi:arrow-left-bold$$
   - $$mdi:arrow-down-bold$$
   - $$mdi:arrow-right-bold$$
-  - {t: 'Ctl+]', s: 'Ctl+}'}
+  - Alt+$$mdi:arrow-right-bold$$
   - {t: '$$mdi:menu-left$$', s: '$$mdi:mouse$$'}
   - $$mdi:mouse-left-click-outline$$
   - {t: '$$mdi:menu-right$$', s: '$$mdi:mouse$$'}
@@ -130,7 +130,7 @@ layers:
   - $$mdi:apple-keyboard-shift$$
   - Sft+Ctl+Z
   - HOME
-  - Sft+Alt+F6
+  - Alt+$$mdi:arrow-up-bold$$
   - END
   - PgDn
   - {t: '$$mdi:transfer$$', type: trans}
