@@ -104,8 +104,8 @@
         control {
             bindings = <
 &kp LA(TAB)     &kp LS(LA(F9))  &kp LC(LEFT)  &kp UP_ARROW    &kp LC(RIGHT)  &kp PAGE_UP                              &mmv MOVE_UP                     &trans       &kp LBRC         &kp LEFT_BRACKET  &kp LEFT_PARENTHESIS  &kp LESS_THAN  &trans
-&kp DEL         &kp LEFT_SHIFT  &kp LEFT      &kp DOWN        &kp RIGHT      &kp LC(RBKT)             &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp C_MUTE   &mkp LCLK        &mkp MCLK         &mkp RCLK             &kp SEMICOLON  &kp GRAVE
-&kp LEFT_SHIFT  &kp LS(LC(Z))   &kp HOME      &kp LS(LA(F6))  &kp END        &kp PAGE_DOWN  &trans                    &mmv MOVE_DOWN                   &trans       &kp EXCLAMATION  &kp C_VOL_UP      &kp C_VOL_DN          &kp QUESTION   &trans
+&kp DEL         &kp LA(LEFT)    &kp LEFT      &kp DOWN        &kp RIGHT      &kp LA(RIGHT)            &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp C_MUTE   &mkp LCLK        &mkp MCLK         &mkp RCLK             &kp SEMICOLON  &kp GRAVE
+&kp LEFT_SHIFT  &kp LS(LC(Z))   &kp HOME      &kp LA(UP)      &kp END        &kp PAGE_DOWN  &trans                    &mmv MOVE_DOWN                   &trans       &kp EXCLAMATION  &kp C_VOL_UP      &kp C_VOL_DN          &kp QUESTION   &trans
                                               &trans          &trans         &trans                                                                    &bootloader  &kp LS(ENTER)    &trans
             >;
 
